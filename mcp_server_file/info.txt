@@ -1,0 +1,3 @@
+server_starter.py -> fill this execution
+server_solution.py - working server
+test_client -> automaed runner (mcp/error)

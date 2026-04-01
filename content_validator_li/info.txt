@@ -1,0 +1,50 @@
+#langgraph
+
+1. maximum control over agnet flow
+2. conditional branching
+3. human in the loop -> HumanINter
+4. Production 
+
+#breaks in prod - Data loaders allrounders
+
+
+Crewai -> agent -role, goal, task crew - team
+
+1. easy
+2. fast multi agent - >
+3. memory -> layer 
+4. supported -> opensource -> 
+
+control agents -> atomic 
+
+autogen -> agent ->conversation agent 
+actors -> agent easy
+strong code -> HIl
+-> mvp - Production
+deploy - prod.  -> ports locked, background -> server 
+
+
+
+
+
+
+Where are you in your project lifecycle
+Early (Langchain/Langraph/Autogen) - prod (Crewai) - research(Autogen)
+
+How important is precise control - execution order?
+critical(langgraph) - moderate(Crewai/autogen) - low(crewai/autogen)
+
+what does your workflow look like?
+complex(crewai/langgraph) - strcutred task(autogen/crewai/autogen) - agent dynamic(crewai)
+
+howe comfortable is your team in learning new stack?
+very - (langrpah) / modereate - crewai/autogen - low(crewai/autogen)
+
+what is your clouf infra
+aws - crewai/langraph - no no no no autogen
+azure - autogen
+gcp - crewai/langraph - no no no no autogen
+
+bussiness goal?
+dynamic -> crewai -> feature integration but -> autogen
+agent -> long langgraph

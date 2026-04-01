@@ -1,0 +1,8 @@
+// {"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"create_note","arguments":{"title":"Unisys first mcp server creation", "body":"by rudra for the team"}}}
+
+// {"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"list_notes","arguments":{}}}
+
+// {"jsonrpc":"2.0","id":5,"method":"tools/call","params":{"name":"delete_note","arguments":{"id":"4"}}}
+
+
+

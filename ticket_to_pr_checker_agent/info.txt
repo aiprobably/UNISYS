@@ -1,0 +1,59 @@
+ticket_pr_agent
+
+#Folder structure
+1. main.py -> run everything(every file that is wriiten in tjis code base)
+2. crew_config.py -> assemble all my crewAi objects (memory, planning etc)
+3. agents.py -> define all my agents in one place (who? what do they know?)
+4. tasks.py -> define what each agewnt must do?, in what order? 
+5. dummy_data.py -> dummy jira ticket + codebase
+6. utils.py -> helper function (load, save etc)
+7. requirements.txt -> all packages details in one script
+8. README.md -> quickstart guide
+
+## What each file responsible?
+main.py 
+this is the file that i will run finally!
+- load .env file (api keys) loaded
+- check key exists - error
+- call build_crew assemble everything
+- call crew.kickoff() start the agents 
+- print report to terminal 
+- save the report "pr_readiness_report_bug-987.md"
+
+## dummy_data.py
+- dummy_jire_ticket =  bug ticket text 
+- dummy_repo = python dict file list, test names, readme summary
+
+## agents.py
+define who each agent is.
+each agent:
+- role = job title (senior testing)
+- goal = what they are trying to achieve
+- backstory = personoaity, expertise, 
+- llm = ai model, brain gemini-2.0-flash
+- max_iter = how many self reflection loop run before final proj
+
+## tasks.py
+define what each agent must produce
+each task:
+- description : the full instruction/prompt for that agent
+- expected_output : what format of output are we expecting must be in 
+- agent : which agwnt does this task
+- context : list if all previous taks whose output this task can read
+
+this is what in agentic "CONTEXT CHAINING": task2 reads task 1's output, 
+task 3 reads task 1+2, task 4 readas all the three -> outcome
+
+## crew_config.py 
+assemble the crew objects with all settings:
+memory = true, agents remember-things across tasks
+embedder = google 004 mooery storage
+planning = true : crew ai reason, befire the whole syarts
+cache=true if the same input is seen againm resuse the chache output
+process = sequential - tasks run one after another
+
+##utils.py 
+helper function suppoert main,py 
+- save_report -> writes mardkown file
+- extract score - parse the score nimber agents
+- calcuate readiness scire - fallback scire key words

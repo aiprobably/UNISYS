@@ -1,0 +1,10 @@
+# Core framework
+crewai>=0.80.0,<2.0.0
+crewai-tools>=0.17.0
+
+# Gemini LLM via litellm (crewai's built-in LLM class uses litellm under the hood)
+# litellm requires "gemini/" prefix in the model name for Google Gemini models
+google-generativeai>=0.8.0
+
+# Environment variable loading
+python-dotenv>=1.0.0,<2.0.0

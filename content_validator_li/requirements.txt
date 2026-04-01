@@ -1,0 +1,7 @@
+autogen-agentchat
+autogen-ext[openai] 
+tavily-python>=0.3.3
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+autogen==0.11.3
+
